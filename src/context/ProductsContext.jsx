@@ -1,9 +1,12 @@
 import React, { createContext, useContext, useState } from 'react'
+import { useSelector } from 'react-redux'
 
 const Products = createContext()
 
 export const ProductsContext = ({ children }) => {
 
+    const pros = useSelector((state => state))
+    console.log(pros)
     const [products, setProducts] = useState([
         {
             id: 1,

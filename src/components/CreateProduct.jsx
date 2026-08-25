@@ -4,7 +4,7 @@ import { useForm } from "react-hook-form";
 import { useNavigate } from "react-router";
 
 const CreateProduct = () => {
-    const { products, setProducts, isUpdated, setIsUpdated} = useGetProducts();
+    const { setProducts, isUpdated, setIsUpdated} = useGetProducts();
     const navigate = useNavigate()
 
     const {
